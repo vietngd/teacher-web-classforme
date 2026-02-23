@@ -1,0 +1,94 @@
+import IcSortAscending from "@mfc/assests/icons/ic_sort_ascending.svg";
+import { GiftRecordData, GiftRecordItem } from "@mfc/helpers/interfaces/exchangePoint";
+import { formatNumber } from "@mfc/helpers/utils/common";
+import CustomPagination from "@mfc/nobi-components/common/table/CustomPagination";
+import { usePaginationData } from "@mfc/nobi-hooks/exchange-points/usePaginationData";
+import Table from '@mui/material/Table';
+import TableBody from '@mui/material/TableBody';
+import TableHead from '@mui/material/TableHead';
+import TableRow from '@mui/material/TableRow';
+import clsx from "clsx";
+import { format } from "date-fns";
+import { useTranslations } from "next-intl";
+import Image from "next/image";
+import TableCellHeader from "../../common/table/TableCellHeader";
+import TableCellStyled from "../../common/table/TableCellStyled";
+
+interface Props {
+  data: GiftRecordData;
+  onSort: Function;
+  onCallBackData: Function;
+  isAscCreatedDate:boolean
+}
+
+const ReceiveTable = ({data, onSort, onCallBackData,isAscCreatedDate}: Props) => {
+  let {changePage, currentData, currentPage, totalPage, totalResult} = usePaginationData(data, 10);
+  const t = useTranslations();
+  const jumpPage = (page: number) => {
+    changePage(page, (currentPage: number) => onCallBackData(currentPage)).then(r => {});
+  };
+
+  return (
+    <div className="flex flex-col md:border-[0.5px] md:border-[#D1D1D1] md:rounded md:p-4 gap-4">
+      <div className="overflow-y-auto">
+        <Table size="small" aria-label="a dense table" className={"table-fixed"}>
+          {/*----------------------Header Title------------------*/}
+          <TableHead>
+            <TableRow>
+              <TableCellHeader value={t("IDS_POINT_EARNING_TASKS")} widthCustom={'w-[226px] md:w-auto'} width={"80%"}/>
+              <TableCellHeader value={t("IDS_DATE")} widthCustom={'w-[172px]'} width={"10%"}>
+                <div className={"flex flex-row items-center justify-between"}>
+                  <p>{t("IDS_COMPLETION_DEADLINE")} </p>
+                  <Image
+                    onClick={() => onSort()}
+                    src={IcSortAscending.src}
+                    alt={""}
+                    width={16} height={16}
+                    className={`w-[16px] h-[16px] cursor-pointer mx-1 ${isAscCreatedDate ? "":"rotate-180"}`}
+                  />
+                </div>
+              </TableCellHeader>
+              <TableCellHeader value={t("IDS_POINTS")} align={"right"} widthCustom={'w-[125px]'} width={"10%"}/>
+            </TableRow>
+          </TableHead>
+
+          {/*----------------------Content Data------------------*/}
+          <TableBody>
+            {currentData() && currentData().length ? currentData().map((item: GiftRecordItem, index: number) => (
+                <TableRow
+                  key={index}
+                >
+                  <TableCellStyled>{item.title}</TableCellStyled>
+                  <TableCellStyled>
+                    {
+                      item.completedAt ?
+                        format(new Date(item.completedAt), "dd/MM/yyyy")
+                        :
+                        <div className={"text-center"}>
+                          <span>-</span>
+                        </div>
+                    }
+                  </TableCellStyled>
+                  <TableCellStyled align={"right"}>
+                    <span
+                      className={clsx(
+                        "text-[#059341]",
+                        "text-12-16 md:text-14-20 font-inter-400 align-top"
+                      )}
+                    >
+                      {`+${formatNumber(item.giftAmount)}`}
+                    </span>
+                  </TableCellStyled>
+                </TableRow>
+              ))
+              : null
+            }
+          </TableBody>
+        </Table>
+      </div>
+      <CustomPagination currentPage={currentPage} totalPage={totalPage} handleChangePage={jumpPage} totalData={totalResult} padding={"7px 12px !important"}/>
+    </div>
+  );
+};
+
+export default ReceiveTable;

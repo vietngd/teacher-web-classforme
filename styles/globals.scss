@@ -1,0 +1,879 @@
+@tailwind base;
+
+@layer base {
+  .no-tailwindcss-base h1,
+  .no-tailwindcss-base h2,
+  .no-tailwindcss-base h3,
+  .no-tailwindcss-base h4,
+  .no-tailwindcss-base h5,
+  .no-tailwindcss-base h6 {
+    font-size: revert;
+    font-weight: revert;
+  }
+
+  .no-tailwindcss-base ol,
+  .no-tailwindcss-base ul {
+    list-style: revert;
+    margin: revert;
+    padding: revert;
+  }
+
+  .no-tailwindcss-base figure {
+    width: revert;
+    margin: 0.9em auto;
+    display: revert !important;
+  }
+
+  .no-tailwindcss-base table {
+    width: 100% !important;
+  }
+
+  .no-tailwindcss-base table td,
+  .no-tailwindcss-base table th {
+    border: 1px solid #bfbfbf;
+    min-width: 2em;
+    padding: 0.4em;
+  }
+
+  img,
+  canvas {
+    @apply inline-block;
+  }
+}
+
+@tailwind components;
+@tailwind utilities;
+
+// font Inter
+@font-face {
+  font-family: Inter Black;
+  font-weight: 900;
+  src: url("https://storage.googleapis.com/mfc-public/fonts/Inter-Black.otf");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter ExtraBold;
+  font-weight: 800;
+  src: url("https://storage.googleapis.com/mfc-public/fonts/Inter-ExtraBold.otf");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter Bold;
+  font-weight: 700;
+  src: url("https://storage.googleapis.com/mfc-public/fonts/Inter-Bold.otf");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter SemiBold;
+  font-weight: 600;
+  src: url("https://storage.googleapis.com/mfc-public/fonts/Inter-SemiBold.otf");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter Medium;
+  font-weight: 500;
+  src: url("https://storage.googleapis.com/mfc-public/fonts/Inter-Medium.otf");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter Regular;
+  font-weight: 400;
+  src: url("https://storage.googleapis.com/mfc-public/fonts/Inter-Regular.otf");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter Light;
+  font-weight: 300;
+  src: url("https://storage.googleapis.com/mfc-public/fonts/Inter-Light.otf");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter ExtraLight;
+  font-weight: 200;
+  src: url("https://storage.googleapis.com/mfc-public/fonts/Inter-ExtraLight.otf");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter Thin;
+  font-weight: 100;
+  src: url("https://storage.googleapis.com/mfc-public/fonts/Inter-Thin.otf");
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  max-width: 100vw;
+  background: white;
+  font-family: Inter Regular;
+  // font-family: Roboto;
+}
+
+html,
+body,
+body > div:first-child,
+div#__next {
+  height: 100%;
+}
+
+:root {
+  --swiper-theme-color: #f05323 !important;
+}
+
+.hover-children {
+  .normal {
+    display: block;
+  }
+
+  .active {
+    display: none;
+  }
+
+  &:hover {
+    .normal {
+      display: none;
+    }
+
+    .active {
+      display: block;
+    }
+  }
+
+  &.has-active {
+    .active {
+      display: block;
+    }
+
+    .normal {
+      display: none;
+    }
+  }
+}
+
+.youtube-container {
+  width: 100%;
+  aspect-ratio: 16/9;
+  position: relative;
+  overflow: hidden;
+
+  // pointer-events: none;
+  iframe {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0;
+    pointer-events: none;
+    width: 100%;
+    height: 1200px;
+  }
+}
+
+.custom-slider {
+  border-radius: 8px;
+
+  &::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    background-color: white;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+  }
+
+  &::-moz-range-thumb {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    -webkit-border-radius: 50%;
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background: white;
+  }
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  padding: 0;
+  border-radius: 2px;
+  outline: none;
+  cursor: pointer;
+}
+
+.custom-scrollbar {
+  scrollbar-color: #252eae;
+
+  /* width */
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  /* Track */
+  &::-webkit-scrollbar-track {
+    border-radius: 4px;
+  }
+
+  /* Handle */
+  &::-webkit-scrollbar-thumb {
+    background: #252eae;
+    border-radius: 4px;
+  }
+
+  /* Handle on hover */
+  &::-webkit-scrollbar-thumb:hover {
+    background: #252eae;
+  }
+}
+
+.menu-item {
+  background: white;
+  color: #000;
+  text-overflow: ellipsis;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  padding: 8px 16px;
+
+  &:hover {
+    background: #252eae !important;
+    color: white;
+  }
+}
+
+.custom-date-range-picker {
+  display: flex;
+
+  & .DateRangePickerInput_arrow_svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  & .DateRangePicker {
+    max-height: 41.2px;
+  }
+
+  & .DateRangePickerInput {
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  & .DateInput input {
+    padding: 7px 11px 7px;
+
+    &.DateInput_input__focused {
+      border-bottom: 2px solid #f05323;
+    }
+  }
+
+  & .DayPicker_transitionContainer,
+  & .DateRangePicker_picker,
+  & .DayPicker {
+    height: 340px !important;
+    border-radius: 8px;
+  }
+
+  & tbody {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    justify-content: center;
+  }
+
+  & tr {
+    display: flex;
+    gap: 10px;
+  }
+
+  & td {
+    height: 30px !important;
+    width: 30px !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: unset;
+  }
+
+  & .CalendarDay__selected,
+  & .CalendarDay__selected:active,
+  & .CalendarDay:hover,
+  & .CalendarDay__selected_span {
+    background: #f05323;
+    color: #ffffff;
+    border: unset;
+    border-radius: 5px;
+  }
+
+  & .DayPickerNavigation__vertical {
+    height: 35px;
+  }
+
+  & .DayPickerNavigation_svg__vertical {
+    height: 25px;
+    width: 25px;
+    margin: auto;
+  }
+
+  &.modal .DateInput {
+    width: unset;
+  }
+
+  &.modal .DateRangePicker_picker {
+    top: 55px !important;
+    left: -22px !important;
+  }
+}
+
+.hidden-scroll-bar {
+  scrollbar-width: none;
+  /* Firefox */
+  -ms-overflow-style: none;
+
+  /* IE 10+ */
+  &::-webkit-scrollbar {
+    background: transparent;
+    /* Chrome/Safari/Webkit */
+    width: 0;
+    height: 0;
+  }
+
+  scroll-behavior: smooth;
+}
+
+.slideshow-wrapper {
+  display: flex;
+  align-items: center;
+  height: 430px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  img {
+    max-height: 430px;
+    height: 430px;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  :global(.swiper-container) {
+    position: relative;
+
+    :global(.swiper-pagination) {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      bottom: 20px;
+      display: flex;
+      z-index: 99;
+
+      :global(.swiper-pagination-bullet) {
+        width: 12px;
+        height: 12px;
+        background-color: #ffffff;
+        border-radius: 100%;
+        margin: 0 10px;
+        cursor: pointer;
+
+        &:global(.swiper-pagination-bullet-active) {
+          background-color: #f05323;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 1200px) {
+  .slideshow-wrapper {
+    height: 320px;
+
+    img {
+      max-height: 320px;
+      height: 320px;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .slideshow-wrapper {
+    height: 220px;
+
+    img {
+      max-height: 220px;
+      height: 220px;
+    }
+  }
+}
+
+// Mobile view
+@media (max-width: 768px) {
+  .slideshow-wrapper {
+    height: 130px;
+
+    img {
+      max-height: 130px;
+      height: 130px;
+    }
+  }
+
+  .slideshow-wrapper {
+    :global(.swiper-container) {
+      :global(.swiper-pagination) {
+        bottom: 10px;
+      }
+    }
+  }
+}
+
+.custom-audio-tag {
+  // audio::-webkit-media-controls-panel
+  // audio::-webkit-media-controls-mute-button
+  // audio::-webkit-media-controls-play-button
+  // audio::-webkit-media-controls-timeline-container
+  // audio::-webkit-media-controls-current-time-display
+  // audio::-webkit-media-controls-time-remaining-display
+  // audio::-webkit-media-controls-timeline
+  // audio::-webkit-media-controls-volume-slider-container
+  // audio::-webkit-media-controls-volume-slider
+  // audio::-webkit-media-controls-seek-back-button
+  // audio::-webkit-media-controls-seek-forward-button
+  // audio::-webkit-media-controls-fullscreen-button
+  // audio::-webkit-media-controls-rewind-button
+  // audio::-webkit-media-controls-return-to-realtime-button
+  // audio::-webkit-media-controls-toggle-closed-captions-button
+  &::-webkit-media-controls {
+    border: solid 1px #ff9666;
+    border-radius: 40px;
+  }
+
+  &::-webkit-media-controls-play-button {
+    color: #ff9666;
+    // filter: invert(100%);
+  }
+
+  &::-webkit-media-controls-current-time-display {
+    display: none;
+  }
+
+  &::-webkit-media-controls-time-remaining-display {
+    display: none;
+  }
+
+  &::-webkit-media-controls-enclosure {
+    background-color: transparent;
+  }
+
+  &::-webkit-media-controls-mute-button {
+    display: none;
+  }
+
+  &::-webkit-media-controls-mute-button {
+    display: none;
+  }
+
+  &::-webkit-media-controls-volume-slider {
+    display: none;
+  }
+
+  &::-webkit-media-controls-volume-control-container {
+    display: none;
+  }
+
+  &::-webkit-media-controls-volume-control-hover-background {
+    display: none;
+  }
+}
+
+.view-more-custom {
+  ul {
+    margin: 0 24px;
+  }
+
+  li {
+    list-style-type: disc;
+    font-size: 12px;
+    line-height: 14px;
+    // margin-bottom: 8px;
+  }
+}
+
+.slider-custom {
+  @media only screen and (max-width: 767px) {
+    border-radius: 16px;
+  }
+
+  *:focus {
+    outline: 0;
+    outline: none;
+  }
+
+  .slick-slide div {
+    outline: none;
+  }
+
+  .slick-list {
+    @media only screen and (max-width: 767px) {
+      border-radius: 16px;
+    }
+  }
+
+  .slick-dots {
+    bottom: 12px;
+
+    li {
+      margin: 0;
+      height: 16px;
+      width: 16px;
+    }
+  }
+
+  .slick-dots li.slick-active button:before {
+    color: white;
+    opacity: 1;
+  }
+
+  .slick-dots li button:before {
+    opacity: 1;
+    color: white;
+  }
+}
+
+.slick-slide {
+  outline: none;
+}
+
+.slick-slider {
+  div {
+    outline: none;
+
+    &:focus {
+      outline: 0;
+    }
+  }
+}
+
+.custom-question-video {
+  img {
+    max-width: 446px;
+
+    @media only screen and (max-width: 767px) {
+      width: 100%;
+    }
+  }
+}
+
+.break-words {
+  word-break: break-words;
+}
+
+.policy-page {
+  b {
+    font-family: Inter Bold;
+  }
+}
+
+@media (max-width: 1024px) {
+  .mobile-none {
+    display: none !important;
+  }
+}
+
+//@media screen and (max-width: 768px) {
+//  .MuiPaginationItem-root,
+//  .MuiPaginationItem-ellipsis {
+//    //width: 38px !important;
+//    padding: 7px 12px;
+//    height: 30px !important;
+//  }
+//}
+//
+//@media screen and (min-width: 769px) {
+//  .MuiPaginationItem-root,
+//  .MuiPaginationItem-ellipsis {
+//    width: 44px !important;
+//    height: 38px !important;
+//  }
+//}
+
+.MuiPagination-ul > li:first-child button {
+  border-top-left-radius: 6px;
+  border-bottom-left-radius: 6px;
+}
+
+.MuiPagination-ul > li:last-child button {
+  border-top-right-radius: 6px;
+  border-bottom-right-radius: 6px;
+}
+
+.popup-scrollbar {
+  &::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    border-radius: 8px;
+    background: #b0b0b0;
+  }
+}
+
+.one-line-text {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-wrap: break-word;
+}
+
+.two-line-text {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-wrap: break-word;
+}
+
+.recharts-cartesian-grid-vertical line {
+  stroke: #d1d1d1;
+  stroke-opacity: 0.3;
+}
+
+.ck.ck-editor__editable {
+  min-height: 120px;
+}
+
+.ck.ck-powered-by {
+  display: none;
+}
+
+.ck.ck-editor__editable > .ck-placeholder::before {
+  color: #b0b0b0;
+  font-family: Inter Regular;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.ck-rounded-corners .ck.ck-editor__main > .ck-editor__editable,
+.ck.ck-editor__main > .ck-editor__editable.ck-rounded-corners {
+  padding: 16px !important;
+  min-height: 160px !important;
+  font-family: Inter Regular;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.ck.ck-editor__editable_inline > :last-child {
+  margin-bottom: 0 !important;
+}
+
+.ck.ck-editor__editable_inline > :first-child {
+  margin-top: 0 !important;
+}
+
+@media (max-width: 1024px) {
+  .ck.ck-editor__editable > .ck-placeholder::before {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .ck-rounded-corners .ck.ck-editor__main > .ck-editor__editable,
+  .ck.ck-editor__main > .ck-editor__editable.ck-rounded-corners {
+    padding: 16px 12px !important;
+    min-height: 138px !important;
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
+
+.bg-gradient-login {
+  background: radial-gradient(
+      100% 316.05% at 100% 55.42%,
+      #8fafff 0%,
+      #bfccff 19.79%,
+      #cbdcff 30.21%,
+      #e0f0ff 45.32%,
+      #e6f7ff 59.95%,
+      #c3edfd 77.01%,
+      #9ee2fc 87.07%,
+      #8ee2ff 96.8%
+    )
+    /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+}
+
+.statistic-print-none {
+  overflow: hidden;
+  height: 0;
+  position: fixed;
+}
+
+@page {
+  size: A4 portrait;
+  // margin: 0.7cm !important;
+  background-color: #edeef0;
+}
+
+@media print {
+  .statistic-print-none {
+    display: block !important;
+    overflow: visible;
+  }
+}
+.custom-notice-text {
+  b {
+    font-family: Inter Semibold;
+    font-weight: 600;
+  }
+  i {
+    font-family: Inter Regular;
+    font-weight: 400;
+  }
+}
+.table-reviews th {
+  padding: 12px 8px;
+  height: 64px;
+}
+.custom-list li::before {
+  content: "•"; /* Dấu chấm */
+  color: currentColor; /* Sử dụng màu chữ hiện tại */
+  font-size: 8px; /* Điều chỉnh kích thước dấu chấm */
+  line-height: 0; /* Giảm khoảng cách dòng */
+  margin-right: 8px; /* Khoảng cách từ dấu chấm đến text */
+  vertical-align: middle; /* Căn giữa dấu chấm với text */
+  display: inline-block; /* Hiển thị dấu chấm như một phần tử inline */
+  width: 2px; /* Chiều rộng của dấu chấm */
+  height: 2px; /* Chiều cao của dấu chấm */
+  margin-left: -12px; /* Điều chỉnh vị trí dấu chấm */
+}
+
+.custom-list li {
+  list-style-type: none; /* Loại bỏ dấu chấm mặc định */
+  position: relative; /* Cho phép căn chỉnh pseudo-element */
+}
+.break-word {
+  word-break: break-word;
+}
+.custom-content-post {
+  ul {
+    margin: 0 16px;
+  }
+  li {
+    list-style-type: disc;
+  }
+  a {
+    color: #4d67ff !important;
+  }
+}
+
+.custom-post-community .ql-container.ql-snow {
+  border: none;
+}
+
+/* styles.css */
+.custom-post-community .ql-editor {
+  padding: 0;
+  p,
+  li {
+    font-family: Inter Regular;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
+
+.custom-post-community .ql-editor.ql-blank::before {
+  left: 0;
+}
+// custom teaching plan menu tree
+.custom-menu-item {
+  &::before {
+    content: "";
+    display: block;
+    position: absolute;
+    z-index: 1;
+    top: 0px;
+    left: 4px;
+    height: 100%;
+    width: 1px;
+    opacity: 1;
+    background: #b0b0b0;
+  }
+  &.menu-active {
+    &::before {
+      background: #252eae;
+    }
+  }
+}
+.custom-first-menu-item {
+  position: relative;
+  &::before {
+    content: "";
+    display: block;
+    position: absolute;
+    z-index: 1;
+    left: 4px;
+    height: 10px;
+    top: 12px;
+    width: 1px;
+    opacity: 1;
+    background: #b0b0b0;
+  }
+  &::after {
+    content: "";
+    display: block;
+    position: absolute;
+    z-index: 5;
+    top: 6px;
+    left: 0px;
+    height: 8px;
+    width: 8px;
+    border-radius: 8px;
+    opacity: 1;
+    background: #b0b0b0;
+    border: 1px solid;
+    border-color: #b0b0b0;
+  }
+}
+
+.scroll-view-horizontal {
+  display: -webkit-flex;
+  display: -moz-box;
+  display: flex;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.scroll-view-horizontal::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: #d9d9d9;
+}

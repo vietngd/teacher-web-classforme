@@ -1,0 +1,1009 @@
+[
+  {
+    "group": {
+      "name": "Nhóm Vật Lý thầy Mai Túc vào 10 (2023-2024)",
+      "id": 4
+    },
+    "user": {
+      "name": "Trần Quang Anh",
+      "role": ["admin"]
+    },
+    "createdAt": "2024-04-12T13:00:00Z",
+    "contents": {
+      "text": "<ul><li>90 ngày cuối #2K6 cmt</li><li>'Quyết tâm' để cùng nhau vượt vũ môn nhé 😤</li></ul>",
+      "images": [
+        "https://storage.googleapis.com/mfc-public/images/community/post_1.png"
+      ]
+    },
+    "reactions": {
+      "total": {
+        "like": 4,
+        "love": 3,
+        "wow": 5
+      },
+      "myReaction": "love"
+    },
+    "comments": [
+      {
+        "user": {
+          "name": "Nguyễn Hà",
+          "role": ["admin"]
+        },
+        "createdAt": "2024-04-15T13:00:00Z",
+        "contents": { "text": "Quyết Tâm!" },
+        "reactions": {
+          "total": {
+            "lovelove": 4,
+            "love": 1
+          },
+          "myReaction": null
+        }
+      },
+      {
+        "user": {
+          "name": "Lê Khánh Huyền",
+          "role": ["member"]
+        },
+        "createdAt": "2024-04-12T13:00:00Z",
+        "contents": {
+          "text": "Vâng ạ!"
+        },
+        "reactions": {
+          "total": {
+            "like": 3,
+            "love": 4
+          },
+          "myReaction": "love"
+        },
+        "comments": [
+          {
+            "user": {
+              "name": "Trần Quang Anh",
+              "role": ["member"]
+            },
+            "createdAt": "2023-08-02T10:15:00Z",
+            "contents": {
+              "text": "Quyết Tâm!"
+            },
+            "reactions": {
+              "total": {
+                "like": 6,
+                "love": 2
+              },
+              "myReaction": "like"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "group": {
+      "name": "Nhóm Vật Lý thầy Mai Túc vào 10 (2023-2024)",
+      "id": 4
+    },
+    "user": {
+      "name": "Nguyễn Lê Bảo Ngọc"
+    },
+    "createdAt": "2024-04-11T13:00:00Z",
+    "contents": {
+      "text": "13 TUẦN ÔN LUYỆN CÓ KỊP KHÔNG ⁉️<br/><ul><li>Tất nhiên là có, còn cố gắng là còn có cơ hội! Cùng trở thành một 'TÔI' nỗ lực hơn từng ngày em nhé!</li><li>2K6 nhận đăng ký tư vấn khóa TỔNG ÔN và LUYỆN ĐỂ (80 đề minh họa - Tương tự đề thi thật) tại đây nhé!</li></ul>",
+      "images": [
+        "https://storage.googleapis.com/mfc-public/images/community/post_2.png"
+      ]
+    },
+    "reactions": {
+      "total": {
+        "like": 4,
+        "love": 3,
+        "haha": 3,
+        "sad": 5,
+        "lovelove": 10,
+        "wow": 12
+      },
+      "myReaction": null
+    },
+    "comments": [
+      {
+        "user": {
+          "name": "Nguyễn Hồng Anh",
+          "role": ["admin"]
+        },
+        "createdAt": "2024-04-04T13:00:00Z",
+        "contents": {
+          "text": "Em đăng ký tư vấn ạ"
+        },
+        "reactions": {
+          "total": {
+            "lovelove": 1,
+            "love": 3
+          },
+          "myReaction": "haha"
+        },
+        "comments": [
+          {
+            "user": {
+              "name": "Lê Hải",
+              "role": ["member"]
+            },
+            "createdAt": "2024-04-08T14:00:00Z",
+            "contents": {
+              "text": "Cho em xin thêm thông tin chi tiết ạ!"
+            },
+            "reactions": {
+              "total": {
+                "like": 2,
+                "love": 1
+              },
+              "myReaction": "like"
+            }
+          }
+        ]
+      },
+      {
+        "user": {
+          "name": "Lê Thu Huyền",
+          "role": ["member"]
+        },
+        "createdAt": "2023-08-02T08:00:00Z",
+        "contents": {
+          "text": "Em nhận tư vấn ạ"
+        },
+        "reactions": {
+          "total": {
+            "like": 5,
+            "love": 2
+          },
+          "myReaction": "love"
+        },
+        "comments": [
+          {
+            "user": {
+              "name": "Nguyễn Thế Anh",
+              "role": ["member"]
+            },
+            "createdAt": "2024-04-08T14:00:00Z",
+            "contents": {
+              "text": "Vâng ạ!"
+            },
+            "reactions": {
+              "total": {
+                "like": 2,
+                "love": 1
+              },
+              "myReaction": "like"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "group": {
+      "name": "Nhóm Vật Lý thầy Mai Túc vào 10 (2023-2024)",
+      "id": 4
+    },
+    "user": {
+      "name": "Nguyễn Văn Nam"
+    },
+    "createdAt": "2024-04-01T13:00:00Z",
+    "contents": {
+      "text": "Cơ sở để ứng dụng tia hồng ngoại trong chiếc điều khiển tivi là dựa trên khả năng?<ul><li>Biến điệu của tia hồng ngoại</li><li>Tác dụng lên phim ảnh của tia hồng ngoại</li><li>Tác dụng nhiệt của tia hồng ngoại</li><li>Không bị nước hấp thụ của tia hồng ngoại</li></ul>"
+    },
+    "reactions": {
+      "total": {
+        "like": 4,
+        "love": 3,
+        "haha": 3,
+        "sad": 5,
+        "lovelove": 10,
+        "wow": 12
+      },
+      "myReaction": null
+    },
+    "comments": [
+      {
+        "user": {
+          "name": "Nguyễn Thị Hoa",
+          "role": ["admin"]
+        },
+        "createdAt": "2024-04-04T13:00:00Z",
+        "contents": {
+          "text": "A"
+        },
+        "reactions": {
+          "total": {
+            "like": 4,
+            "love": 3
+          },
+          "myReaction": "like"
+        }
+      },
+      {
+        "user": {
+          "name": "Nguyễn Thành Đạt",
+          "role": ["member"]
+        },
+        "createdAt": "2023-08-02T08:00:00Z",
+        "contents": {
+          "text": "B ạ"
+        },
+        "reactions": {
+          "total": {
+            "haha": 5,
+            "love": 2
+          },
+          "myReaction": null
+        },
+        "comments": [
+          {
+            "user": {
+              "name": "Nguyễn Thế Anh",
+              "role": ["member"]
+            },
+            "createdAt": "2024-04-08T14:00:00Z",
+            "contents": {
+              "text": "B ạ!"
+            },
+            "reactions": {
+              "total": {
+                "like": 2,
+                "love": 1
+              },
+              "myReaction": "love"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "group": {
+      "name": "Nhóm Vật Lý thầy Mai Túc vào 10 (2023-2024)",
+      "id": 4
+    },
+    "user": {
+      "name": "Nguyễn Hữu Thắng"
+    },
+    "createdAt": "2024-04-01T13:00:00Z",
+    "contents": {
+      "text": "Trong các tia sau, tia nào dùng để sấy khô trong công nghệ nông sản?<ul><li>Tia hồng ngoại</li><li>Tia X</li><li>Tia tử ngoại</li><li>Tia tím</li></ul>Cho thầy biết đáp án ở comment nhé!"
+    },
+    "reactions": {
+      "total": {
+        "like": 4,
+        "love": 3,
+        "haha": 3,
+        "sad": 5,
+        "lovelove": 10,
+        "wow": 12
+      },
+      "myReaction": null
+    },
+    "comments": [
+      {
+        "user": {
+          "name": "Nguyễn Hoàng",
+          "role": ["admin"]
+        },
+        "createdAt": "2024-04-04T13:00:00Z",
+        "contents": {
+          "text": "Tia hồng ngoại"
+        },
+        "reactions": {
+          "total": {
+            "sad": 4,
+            "love": 1
+          },
+          "myReaction": null
+        }
+      },
+      {
+        "user": {
+          "name": "Lê Hải",
+          "role": ["member"]
+        },
+        "createdAt": "2023-08-02T08:00:00Z",
+        "contents": {
+          "text": "B ạ"
+        },
+        "reactions": {
+          "total": {
+            "wow": 2,
+            "love": 2
+          },
+          "myReaction": "love"
+        },
+        "comments": [
+          {
+            "user": {
+              "name": "Am Trần",
+              "role": ["member"]
+            },
+            "createdAt": "2024-04-08T14:00:00Z",
+            "contents": {
+              "text": "B ạ!"
+            },
+            "reactions": {
+              "total": {
+                "like": 2,
+                "love": 1
+              },
+              "myReaction": "like"
+            }
+          }
+        ]
+      },
+      {
+        "user": {
+          "name": "Đỗ Đức Anh"
+        },
+        "createdAt": "2024-04-04T13:00:00Z",
+        "contents": {
+          "text": "Tia hồng ngoại"
+        },
+        "reactions": {
+          "total": {
+            "like": 4,
+            "sad": 5
+          },
+          "myReaction": "like"
+        }
+      }
+    ]
+  },
+  {
+    "group": {
+      "name": "Nhóm Vật Lý thầy Mai Túc vào 10 (2023-2024)",
+      "id": 4
+    },
+    "user": {
+      "name": "Lê Hoài"
+    },
+    "createdAt": "2024-04-01T13:00:00Z",
+    "contents": {
+      "text": "Lý 11 thì mình nên ôn như thế nào ạ? Mình bỏ được chương nào phần nào không ạ?",
+      "images": [
+        "https://storage.googleapis.com/mfc-public/images/banner-thay-giao-1.jpeg"
+      ]
+    },
+    "reactions": {
+      "total": {
+        "like": 4,
+        "love": 3,
+        "haha": 3,
+        "sad": 5,
+        "lovelove": 10,
+        "wow": 12
+      },
+      "myReaction": null
+    },
+    "comments": [
+      {
+        "user": {
+          "name": "Nguyễn Thế Anh",
+          "role": ["admin"]
+        },
+        "createdAt": "2024-04-04T13:00:00Z",
+        "contents": {
+          "text": "2k6 cần ôn Vật lý 11 ở mức thông hiểu và nhận biết cả 7 chương"
+        },
+        "reactions": {
+          "total": {
+            "wow": 1,
+            "like": 3
+          },
+          "myReaction": "love"
+        }
+      },
+      {
+        "user": {
+          "name": "An Trần",
+          "role": ["member"]
+        },
+        "createdAt": "2023-08-02T08:00:00Z",
+        "contents": {
+          "text": "Nên hiểu và nắm kiến thức cơ bản em nhé!"
+        },
+        "reactions": {
+          "total": {
+            "like": 1,
+            "sad": 2
+          },
+          "myReaction": "haha"
+        },
+        "comments": [
+          {
+            "user": {
+              "name": "An Trần",
+              "role": ["member"]
+            },
+            "createdAt": "2024-04-08T14:00:00Z",
+            "contents": {
+              "text": "Luyện tập các dạng đề cương Lý 11!"
+            },
+            "reactions": {
+              "total": {
+                "like": 2,
+                "love": 1
+              },
+              "myReaction": "like"
+            }
+          },
+          {
+            "user": {
+              "name": "An Trần",
+              "role": ["member"]
+            },
+            "createdAt": "2024-04-08T14:00:00Z",
+            "contents": {
+              "text": "Học nhóm"
+            },
+            "reactions": {
+              "total": {
+                "like": 2,
+                "love": 3
+              },
+              "myReaction": null
+            }
+          }
+        ]
+      },
+      {
+        "user": {
+          "name": "Đinh Hà My"
+        },
+        "createdAt": "2024-04-04T13:00:00Z",
+        "contents": {
+          "text": "Cùng thắc mắc"
+        },
+        "reactions": {
+          "total": {
+            "haha": 1,
+            "love": 4
+          },
+          "myReaction": "haha"
+        }
+      }
+    ]
+  },
+  {
+    "group": {
+      "name": "Nhóm Vật Lý thầy Mai Túc vào 10 (2023-2024)",
+      "id": 4
+    },
+    "user": {
+      "name": "Vũ Lê Minh Anh"
+    },
+    "createdAt": "2024-04-01T13:00:00Z",
+    "contents": {
+      "text": "Trong các nguồn bức xạ đang hoạt động dưới đây, nguồn phát ra tia tử ngoại mạnh nhất là?<ul><li>Màn hình máy vô tuyến</li><li>Lò vi sóng</li><li>Hồ quang điện</li><li>Máy sưởi điện</li></ul>"
+    },
+    "reactions": {
+      "total": {
+        "like": 4,
+        "love": 3,
+        "haha": 3,
+        "sad": 5,
+        "lovelove": 10,
+        "wow": 12
+      },
+      "myReaction": null
+    },
+    "comments": [
+      {
+        "user": {
+          "name": "Lê Bảo Sơn",
+          "role": ["admin"]
+        },
+        "createdAt": "2024-04-04T13:00:00Z",
+        "contents": {
+          "text": "Hồ quang điện phải không ạ?"
+        },
+        "reactions": {
+          "total": {
+            "like": 4,
+            "love": 3,
+            "lovelove": 1
+          },
+          "myReaction": "love"
+        }
+      },
+      {
+        "user": {
+          "name": "Hứa Đặng Tùng",
+          "role": ["member"]
+        },
+        "createdAt": "2023-08-02T08:00:00Z",
+        "contents": {
+          "text": "Có phải thiết bị nào có công suất càng lớn thì càng phát ra tia tử ngoại mạnh không ạ?"
+        },
+        "reactions": {
+          "total": {
+            "like": 5,
+            "love": 2
+          },
+          "myReaction": "like"
+        },
+        "comments": [
+          {
+            "user": {
+              "name": "An Trần",
+              "role": ["member"]
+            },
+            "createdAt": "2024-04-08T14:00:00Z",
+            "contents": {
+              "text": "C ạ"
+            },
+            "reactions": {
+              "total": {
+                "like": 2,
+                "love": 1
+              },
+              "myReaction": "like"
+            }
+          }
+        ]
+      },
+      {
+        "user": {
+          "name": "Cao Trung Đức"
+        },
+        "createdAt": "2024-04-04T13:00:00Z",
+        "contents": {
+          "text": "C ạ"
+        },
+        "reactions": {
+          "total": {
+            "sad": 1,
+            "love": 3
+          },
+          "myReaction": null
+        }
+      }
+    ]
+  },
+  {
+    "group": {
+      "name": "Nhóm Vật Lý thầy Mai Túc vào 10 (2023-2024)",
+      "id": 4
+    },
+    "user": {
+      "name": "Mai Văn Túc"
+    },
+    "createdAt": "2024-04-01T13:00:00Z",
+    "contents": {
+      "text": "▶ Dành cho 2K6 muốn đạt 7+<br/>→ TÀI LIỆU '7 ngày chinh phục Trắc nghiệm Lý thuyết Vật Lí' - Tự tin giải NHANH Trắc nghiệm trong đúng 7 ngày: https://forms.gle/h1nSkjMQi7ETiKnt7<br/>▶ Dành cho 2K6 muốn đạt 8+<br/>→ TÀI LIỆU TỔNG ÔN (7 ngày 7 điểm - 8 tuần 8 điểm) & Tài liệu Luyện đề (80 đề minh họa - Tương tự đề thi thật): https://forms.gle/JDXxBgdpoYUcWBG98<br/>​▶ Dành cho 2K7:<br/>→ TÀI LIỆU ÔN TẬP DÀNH CHO 2K7 (Vật Lí 12 - 2025): https://forms.gle/Ye3EgrNJnqpqh7P37",
+      "images": [
+        "https://storage.googleapis.com/mfc-public/images/community/post_4.png"
+      ]
+    },
+    "reactions": {
+      "total": {
+        "like": 4,
+        "love": 3,
+        "haha": 3,
+        "sad": 5,
+        "lovelove": 10,
+        "wow": 12
+      },
+      "myReaction": null
+    },
+    "comments": [
+      {
+        "user": {
+          "name": "Nguyễn Hồng Minh",
+          "role": ["member"]
+        },
+        "createdAt": "2024-04-04T13:00:00Z",
+        "contents": {
+          "text": "Chấm chống trôi bài"
+        },
+        "reactions": {
+          "total": {
+            "like": 4,
+            "haha": 1
+          },
+          "myReaction": null
+        }
+      },
+      {
+        "user": {
+          "name": "Hoàng Thảo Chi",
+          "role": ["member"]
+        },
+        "createdAt": "2023-08-02T08:00:00Z",
+        "contents": {
+          "text": "Em cảm ơn thầy"
+        },
+        "reactions": {
+          "total": {
+            "like": 5,
+            "love": 2
+          },
+          "myReaction": "like"
+        },
+        "comments": [
+          {
+            "user": {
+              "name": "An Trần",
+              "role": ["member"]
+            },
+            "createdAt": "2024-04-08T14:00:00Z",
+            "contents": {
+              "text": "Em cảm ơn thầy!"
+            },
+            "reactions": {
+              "total": {
+                "like": 2,
+                "love": 1
+              },
+              "myReaction": "like"
+            }
+          }
+        ]
+      },
+      {
+        "user": {
+          "name": "Lê Thu Huyền"
+        },
+        "createdAt": "2024-04-04T13:00:00Z",
+        "contents": {
+          "text": "Cảm ơn thầy nhiều ạ"
+        },
+        "reactions": {
+          "total": {
+            "like": 1,
+            "wow": 4
+          },
+          "myReaction": null
+        }
+      }
+    ]
+  },
+  {
+    "group": {
+      "name": "Nhóm Vật Lý thầy Mai Túc vào 10 (2023-2024)",
+      "id": 4
+    },
+    "user": {
+      "name": "Mai Văn Túc"
+    },
+    "createdAt": "2024-04-01T13:00:00Z",
+    "contents": {
+      "text": "PHÂN BIỆT TIA X VÀ TIA GAMMA<br/>Tia X là loại tia bức xạ có bước sóng từ 0,01 đến 10 nanometer, tương ứng với năng lượng từ 100 eV đến 100 keV. Tia X được tạo ra bằng cách bắn điện tử từ một ống chân không điện đột vào một tấm kim loại. Khi điện tử va chạm với nguyên tử kim loại, sẽ tạo ra tia X.<br/>Tia gamma là loại tia phóng xạ có khả năng xuyên thấu sâu vào các vật liệu. Tia gamma có bước sóng ngắn hơn so với tia X, do đó có năng lượng cao hơn và có khả năng xuyên thấu qua các vật liệu dày hơn.<br/>Ứng dụng của tia X và tia gamma cũng rất khác nhau, đừng để nhầm lẫn nhé các em!",
+      "images": [
+        "https://storage.googleapis.com/mfc-public/images/community/post_5.png"
+      ]
+    },
+    "reactions": {
+      "total": {
+        "like": 4,
+        "love": 3,
+        "haha": 3,
+        "sad": 5,
+        "lovelove": 10,
+        "wow": 12
+      },
+      "myReaction": null
+    },
+    "comments": [
+      {
+        "user": {
+          "name": "Chu Quang Thảo",
+          "role": ["member"]
+        },
+        "createdAt": "2024-04-04T13:00:00Z",
+        "contents": {
+          "text": "Thầy ơi thầy lên bài phân biệt tia hồng ngoại và tử ngoại đi ạ"
+        },
+        "reactions": {
+          "total": {
+            "sad": 4,
+            "love": 3
+          },
+          "myReaction": "haha"
+        }
+      },
+      {
+        "user": {
+          "name": "Mai Lê Anh",
+          "role": ["member"]
+        },
+        "createdAt": "2023-08-02T08:00:00Z",
+        "contents": {
+          "text": "Tia gamma có hại cho con người hơn tia X đúng không thầy?"
+        },
+        "reactions": {
+          "total": {
+            "like": 5,
+            "love": 2
+          },
+          "myReaction": "like"
+        },
+        "comments": [
+          {
+            "user": {
+              "name": "An Trần",
+              "role": ["member"]
+            },
+            "createdAt": "2024-04-08T14:00:00Z",
+            "contents": {
+              "text": "Chấm!"
+            },
+            "reactions": {
+              "total": {
+                "like": 2,
+                "love": 1
+              },
+              "myReaction": "like"
+            }
+          }
+        ]
+      },
+      {
+        "user": {
+          "name": "Lê Thùy Anh"
+        },
+        "createdAt": "2024-04-04T13:00:00Z",
+        "contents": {
+          "text": "Mong được thầy rep cmt 1 lần"
+        },
+        "reactions": {
+          "total": {
+            "like": 4,
+            "love": 1
+          },
+          "myReaction": null
+        }
+      }
+    ]
+  },
+
+  {
+    "group": {
+      "name": "Nhóm Vật Lý thầy Mai Túc vào 10 (2023-2024)",
+      "id": 4
+    },
+    "user": {
+      "name": "Mai Văn Túc"
+    },
+    "createdAt": "2024-04-01T13:00:00Z",
+    "contents": {
+      "text": "ỨNG DỤNG CỦA SÓNG ÂM<br/>Bên cạnh ứng dụng trong siêu âm y học, sóng âm còn có tác dụng trong điều trị ung thư. Tại Bệnh viện Princess Grace, các nhà nghiên cứu đã tìm hiểu và phát triển một kỹ thuật sử dụng sóng âm có tần số cao để phá huỷ các tế bào ung thư. Khi sử dụng máy siêu âm hội tự cường độ cao để phát ra các âm thanh truyền một chùm tia mạnh đến một phần cụ thể của các tế bào ung thư sẽ giúp làm được điều đó.<br/>Quá trình này giúp các tế bào ung thư bị tăng nhiệt theo đúng mức độ mong muốn. Sau đó chúng sẽ chết đi.<br/>Cmt cho thầy biết thêm ứng dụng của sóng âm nhé!"
+    },
+    "reactions": {
+      "total": {
+        "like": 4,
+        "love": 3,
+        "haha": 3,
+        "sad": 5,
+        "lovelove": 10,
+        "wow": 12
+      },
+      "myReaction": null
+    },
+    "comments": [
+      {
+        "user": {
+          "name": "Lê Thị Cẩm Ly",
+          "role": ["member"]
+        },
+        "createdAt": "2024-04-04T13:00:00Z",
+        "contents": {
+          "text": "Khử tiếng ồn ạ"
+        },
+        "reactions": {
+          "total": {
+            "like": 1,
+            "love": 3
+          },
+          "myReaction": "like"
+        }
+      },
+      {
+        "user": {
+          "name": "Đinh Hà My",
+          "role": ["member"]
+        },
+        "createdAt": "2023-08-02T08:00:00Z",
+        "contents": {
+          "text": "Thầy ơi khi nào đến buổi dạy các dạng bài bước sóng ạ?"
+        },
+        "reactions": {
+          "total": {
+            "like": 5,
+            "love": 2
+          },
+          "myReaction": "like"
+        },
+        "comments": [
+          {
+            "user": {
+              "name": "An Trần",
+              "role": ["member"]
+            },
+            "createdAt": "2024-04-08T14:00:00Z",
+            "contents": {
+              "text": "Em cảm ơn thầy!"
+            },
+            "reactions": {
+              "total": {
+                "like": 2,
+                "love": 1
+              },
+              "myReaction": "like"
+            }
+          }
+        ]
+      },
+      {
+        "user": {
+          "name": "Đỗ Đức Anh"
+        },
+        "createdAt": "2024-04-04T13:00:00Z",
+        "contents": {
+          "text": "Tách, khử tiếng ồn."
+        },
+        "reactions": {
+          "total": {
+            "like": 4,
+            "love": 3
+          },
+          "myReaction": "like"
+        }
+      }
+    ]
+  },
+
+  {
+    "group": {
+      "name": "Nhóm Vật Lý thầy Mai Túc vào 10 (2023-2024)",
+      "id": 4
+    },
+    "user": {
+      "name": "Nguyễn Lê Bảo Ngọc"
+    },
+    "createdAt": "2024-04-04T13:00:00Z",
+    "contents": {
+      "text": "Cơ sở để ứng dụng tia hồng ngoại trong chiếc điều khiển tivi là dựa trên khả năng?",
+      "files": [
+        {
+          "id": 975,
+          "name": "Vật lý",
+          "label": "Vật lý",
+          "url": "https://storage.googleapis.com/mfc-el/cfm/document/Huong-dan-thi-SPEAKING.pdf",
+          "contentType": "application/pdf",
+          "fileSize": 177980
+        },
+        {
+          "id": 2580,
+          "name": "Huong-dan-thi-vat-ly",
+          "label": "Huong-dan-thi-vat-ly",
+          "url": "https://storage.googleapis.com/mfc-el/cfm/document/Huong-dan-thi-SPEAKING.pdf",
+          "contentType": "application/pdf",
+          "fileSize": 177980
+        }
+      ]
+    },
+    "reactions": {
+      "total": {
+        "like": 4,
+        "love": 3,
+        "haha": 3,
+        "sad": 5,
+        "lovelove": 10,
+        "wow": 12
+      },
+      "myReaction": null
+    },
+    "comments": [
+      {
+        "user": {
+          "name": "Trần Quang Anh",
+          "role": ["admin"]
+        },
+        "createdAt": "2024-04-04T13:00:00Z",
+        "contents": {
+          "text": "Đúng vậy, tia hồng ngoại có thể được sử dụng để truyền tải tín hiệu vì khả năng xuyên qua không khí và không bị nhiễu bởi ánh sáng môi trường."
+        },
+        "reactions": {
+          "total": {
+            "like": 4,
+            "love": 3
+          },
+          "myReaction": "like"
+        },
+        "comments": [
+          {
+            "user": {
+              "name": "Lê Bảo Sơn",
+              "role": ["member"]
+            },
+            "createdAt": "2023-08-01T14:00:00Z",
+            "contents": {
+              "text": "Vậy là nhờ vào tính chất hấp thụ và phản xạ khác nhau của các vật liệu trước tia hồng ngoại phải không?"
+            },
+            "reactions": {
+              "total": {
+                "like": 2,
+                "love": 1
+              },
+              "myReaction": "like"
+            }
+          },
+          {
+            "user": {
+              "name": "Vũ Lê Minh Anh",
+              "role": ["member"]
+            },
+            "createdAt": "2023-08-01T15:00:00Z",
+            "contents": {
+              "text": "Chính xác, cũng bởi vì lý do đó mà tia hồng ngoại có thể sử dụng trong nhiều ứng dụng khác nhau."
+            },
+            "reactions": {
+              "total": {
+                "like": 3,
+                "love": 2
+              },
+              "myReaction": "love"
+            }
+          }
+        ]
+      },
+      {
+        "user": {
+          "name": "Nguyễn Thế Anh",
+          "role": ["member"]
+        },
+        "createdAt": "2023-08-02T08:00:00Z",
+        "contents": {
+          "text": "Thật thú vị! Tôi không biết tia hồng ngoại lại có thể ứng dụng rộng rãi đến vậy."
+        },
+        "reactions": {
+          "total": {
+            "like": 5,
+            "love": 2
+          },
+          "myReaction": "like"
+        }
+      },
+      {
+        "user": {
+          "name": "Nguyễn Lê Bảo Ngọc",
+          "role": ["member"]
+        },
+        "createdAt": "2023-08-02T09:30:00Z",
+        "contents": {
+          "text": "Mọi người có thể giới thiệu thêm về các ứng dụng khác của tia hồng ngoại không?"
+        },
+        "reactions": {
+          "total": {
+            "like": 3,
+            "love": 4
+          },
+          "myReaction": "love"
+        },
+        "comments": [
+          {
+            "user": {
+              "name": "Nguyễn Hồng Anh",
+              "role": ["member"]
+            },
+            "createdAt": "2023-08-02T10:15:00Z",
+            "contents": {
+              "text": "Một ứng dụng phổ biến khác của tia hồng ngoại là trong các hệ thống giám sát và camera an ninh."
+            },
+            "reactions": {
+              "total": {
+                "like": 6,
+                "love": 2
+              },
+              "myReaction": "like"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

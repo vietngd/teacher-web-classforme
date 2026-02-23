@@ -1,0 +1,92 @@
+definitions:
+  caches:
+    yarn: ~/.cache/yarn
+    node-modules: node_modules
+  services:
+    docker:
+      memory: 3072
+  scripts:
+    setCommonEnv: &setCommonEnvScript if [ -f env.sh ]; then source env.sh && cat env.sh ; fi &&
+      export IMAGE_NAME="${DOCKER_REGISTRY}/${BITBUCKET_REPO_FULL_NAME}" &&
+      export IMAGE_TAG=$([[ ! -z "${BITBUCKET_TAG}" ]] && echo "${BITBUCKET_TAG}" || echo "${BITBUCKET_BRANCH}-${BITBUCKET_BUILD_NUMBER}") &&
+      export FULL_IMAGE_NAME="${IMAGE_NAME}:${IMAGE_TAG}" &&
+      export DOCKER_BUILD_ARGS=$(cat .ci/docker_args.envrc 2>/dev/null | sed 's/^/--build-arg /') &&
+
+      export TMP_IMAGE_ARTIFACT="tmp.docker"
+
+    authGcp: &authGcpScript echo ${GCLOUD_API_KEYFILE} | base64 -d > ./gcloud-api-key.json &&
+      gcloud auth activate-service-account --key-file gcloud-api-key.json &&
+      gcloud config set project $GCLOUD_ARTIFACT_REGISTRY_PROJECT &&
+      echo "MAVEN_USERNAME=_json_key_base64" >> docker_args.envrc &&
+      echo "MAVEN_PASSWORD=${GCLOUD_API_KEYFILE}" >> docker_args.envrc
+
+    authGcpDev: &authGcpScriptDev echo ${GCLOUD_API_KEYFILE_DEV} | base64 -d > ./gcloud-api-key.json &&
+      gcloud auth activate-service-account --key-file gcloud-api-key.json &&
+      gcloud config set project $GCLOUD_PROJECT_DEV 
+
+steps:
+  - step: &buildDockerStep
+      name: Build Next.js and Push Docker
+      image: google/cloud-sdk:alpine
+      size: 2x
+      services:
+        - docker
+      caches:
+        - yarn
+        - node-modules
+      script:
+        - apk add --no-cache nodejs npm git curl
+        - npm install -g yarn
+        - *setCommonEnvScript
+        - *authGcpScript
+        - yarn install --frozen-lockfile --omit=optional --production
+        - npx update-browserslist-db@latest --force || true
+        - npx next telemetry disable
+        - |
+          echo "Current branch: $BITBUCKET_BRANCH"
+          if [[ "$BITBUCKET_BRANCH" == 'dev' ]]; then
+            yarn build:dev
+          else
+            yarn build
+          fi
+        - mkdir -p .docker-build
+        - cp -r .next public node_modules package.json yarn.lock .docker-build/
+        - cp Dockerfile .docker-build/
+        - cp -r .env.* .docker-build/
+        - cp Dockerfile.dev .docker-build/
+        - cd .docker-build
+        - export DOCKER_BUILDKIT=0
+        - if [[ $BITBUCKET_BRANCH == 'master' ]]; then export DOCKER_CURRENT_BUILD_FILE=''; fi
+        - if [[ $BITBUCKET_BRANCH == 'pilot' ]]; then export DOCKER_CURRENT_BUILD_FILE=''; fi
+        - if [[ $BITBUCKET_BRANCH == 'dev' ]]; then export DOCKER_CURRENT_BUILD_FILE='-f Dockerfile.dev'; fi
+        - if [[ $BITBUCKET_BRANCH == 'china' ]]; then export DOCKER_CURRENT_BUILD_FILE='-f Dockerfile.dev'; fi
+        - if [[ $BITBUCKET_BRANCH == 'korean_dev' ]]; then export DOCKER_CURRENT_BUILD_FILE='-f Dockerfile.dev'; fi
+        - if [[ $BITBUCKET_BRANCH == 'china_prod' ]]; then export DOCKER_CURRENT_BUILD_FILE=''; fi
+        - if [[ $BITBUCKET_BRANCH == 'korean_prod' ]]; then export DOCKER_CURRENT_BUILD_FILE=''; fi
+        - if [[ -f docker_args.envrc ]]; then export DOCKER_BUILD_ARGS=$(cat docker_args.envrc | sed 's@^@--build-arg @g' | paste -s -d " "); fi
+        - gcloud auth configure-docker ${DOCKER_REGISTRY_REGION}-docker.pkg.dev
+        - docker build ${DOCKER_CURRENT_BUILD_FILE} -t ${FULL_IMAGE_NAME} .
+        - docker push ${FULL_IMAGE_NAME}
+  - step: &deployImage
+      name: Deploy kubernetes
+      image: google/cloud-sdk:latest
+      script:
+        - *setCommonEnvScript
+        - *authGcpScriptDev
+        - gcloud container clusters get-credentials ${CLUSTER_NAME_DEV} --zone ${ZONE_CLUSTER_DEV} --project ${GCLOUD_PROJECT_DEV}
+        - kubectl set image deployment/${DEPLOYMENT_NAME_DEV} ${CONTAINER_NAME}=${FULL_IMAGE_NAME} -n ${NAMESPACE_DEV} #${DEPLOYMENT_NAME_DEV} có thể thay thế bằng tên $BITBUCKET_REPO_SLUG nếu trùng tên
+pipelines:
+  tags:
+    v*:
+      - step: *buildDockerStep
+        deployment: production
+
+  branches:
+    dev:
+      - step: *buildDockerStep
+      - step: *deployImage
+        deployment: development
+
+    master:
+      - step: *buildDockerStep
+        deployment: production

@@ -1,0 +1,30 @@
+<svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g id="laptop 1" clip-path="url(#clip0_1793_36611)">
+        <g id="Group">
+            <path id="Vector" d="M15.5305 12.8242H1.46986C1.17895 12.8242 0.936523 13.0666 0.936523 13.3576C0.936523 13.8909 1.34864 14.303 1.85774 14.303H15.1426C15.6517 14.303 16.0638 13.8666 16.0638 13.3576C16.088 13.0666 15.8456 12.8242 15.5305 12.8242Z" stroke="#4D67FF" stroke-width="0.4" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+            <path id="Vector_2" d="M14.9001 6.22871V11.9499C14.9001 12.4348 14.5122 12.7984 14.0516 12.7984H2.94858C2.46373 12.7984 2.1001 12.4105 2.1001 11.9499V4.48325C2.1001 3.9984 2.48798 3.63477 2.94858 3.63477H9.80919" stroke="#4D67FF" stroke-width="0.4" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+            <g id="Group_2">
+                <g id="Group_3">
+                    <path id="Vector_3" d="M6.87597 7.65917C7.37136 7.65917 7.77294 7.25759 7.77294 6.7622C7.77294 6.26682 7.37136 5.86523 6.87597 5.86523C6.38059 5.86523 5.979 6.26682 5.979 6.7622C5.979 7.25759 6.38059 7.65917 6.87597 7.65917Z" stroke="#4D67FF" stroke-width="0.4" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path id="Vector_4" d="M5.39725 10.5919C5.0821 10.5919 4.81543 10.3494 4.81543 10.0343C4.81543 8.89489 5.73664 8.53125 6.90028 8.53125C8.06391 8.53125 8.98513 8.89489 8.98513 10.0343C8.98513 10.3494 8.71846 10.5919 8.40331 10.5919H5.39725Z" stroke="#4D67FF" stroke-width="0.4" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <g id="Group_4">
+                    <path id="Vector_5" d="M6.87597 7.65917C7.37136 7.65917 7.77294 7.25759 7.77294 6.7622C7.77294 6.26682 7.37136 5.86523 6.87597 5.86523C6.38059 5.86523 5.979 6.26682 5.979 6.7622C5.979 7.25759 6.38059 7.65917 6.87597 7.65917Z" stroke="#4D67FF" stroke-width="0.4" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path id="Vector_6" d="M5.39725 10.5919C5.0821 10.5919 4.81543 10.3494 4.81543 10.0343C4.81543 8.89489 5.73664 8.53125 6.90028 8.53125C8.06391 8.53125 8.98513 8.89489 8.98513 10.0343C8.98513 10.3494 8.71846 10.5919 8.40331 10.5919H5.39725Z" stroke="#4D67FF" stroke-width="0.4" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+            </g>
+            <path id="Vector_7" d="M13.9304 6.22971V11.854H3.06982V4.60547H9.80922" stroke="#4D67FF" stroke-width="0.4" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+            <path id="Vector_8" d="M10.6094 1.67188H15.2882C15.7246 1.67188 16.0882 2.03551 16.0882 2.47187V5.45369C16.0882 5.89006 15.7246 6.25369 15.2882 6.25369H12.5246C12.3306 6.25369 12.1609 6.32642 12.0155 6.47188L11.5791 6.90824C11.3609 7.12642 10.9973 6.98097 10.9973 6.66581C10.9973 6.44763 10.8033 6.25369 10.5852 6.25369C10.1488 6.25369 9.78516 5.89006 9.78516 5.45369V2.47187C9.8094 2.03551 10.173 1.67188 10.6094 1.67188Z" stroke="#4D67FF" stroke-width="0.4" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+            <g id="Group_5">
+                <path id="Vector_9" d="M10.8032 3.10156H15.0941" stroke="#4D67FF" stroke-width="0.4" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                <path id="Vector_10" d="M10.8032 4.02344H15.0941" stroke="#4D67FF" stroke-width="0.4" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                <path id="Vector_11" d="M10.8032 4.94336H13.3972" stroke="#4D67FF" stroke-width="0.4" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <clipPath id="clip0_1793_36611">
+            <rect width="16" height="16" fill="white" transform="translate(0.5)"/>
+        </clipPath>
+    </defs>
+</svg>

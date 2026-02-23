@@ -1,0 +1,11 @@
+.git
+.results
+scripts
+*Dockerfile*
+node_modules
+.env.local
+.env
+.next
+.vscode
+README.md
+.dockerignore
